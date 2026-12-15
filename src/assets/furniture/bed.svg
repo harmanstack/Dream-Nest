@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" width="100%" height="100%">
+  <defs>
+    <linearGradient id="headboard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="duvet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="40%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="runner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <filter id="bedShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Bed Base / Frame -->
+  <rect x="4" y="4" width="132" height="152" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" filter="url(#bedShadow)"/>
+
+  <!-- Headboard -->
+  <rect x="4" y="4" width="132" height="16" rx="4" fill="url(#headboard)" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Fitted Sheet Base (Top section under pillows) -->
+  <rect x="8" y="20" width="124" height="42" fill="#e2e8f0"/>
+
+  <!-- Left Pillow -->
+  <rect x="14" y="24" width="50" height="30" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="18" y="27" width="42" height="24" rx="4" fill="none" stroke="#cbd5e1" stroke-width="0.8"/>
+  <circle cx="39" cy="39" r="1.5" fill="#cbd5e1"/>
+
+  <!-- Right Pillow -->
+  <rect x="76" y="24" width="50" height="30" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="80" y="27" width="42" height="24" rx="4" fill="none" stroke="#cbd5e1" stroke-width="0.8"/>
+  <circle cx="101" cy="39" r="1.5" fill="#cbd5e1"/>
+
+  <!-- Duvet Fold / Turnback -->
+  <path d="M 8 62 Q 70 68 132 62 L 132 72 Q 70 78 8 72 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+
+  <!-- Main Duvet / Blanket -->
+  <path d="M 8 70 Q 70 76 132 70 L 132 152 C 132 154 130 156 128 156 L 12 156 C 10 156 8 154 8 152 Z" fill="url(#duvet)" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- Duvet soft creases -->
+  <path d="M 20 85 Q 35 110 25 145" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 120 85 Q 105 110 115 145" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 70 85 Q 68 115 70 145" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Bed Runner / Throw (Bottom Accent) -->
+  <rect x="8" y="128" width="124" height="26" fill="url(#runner)" stroke="#1e40af" stroke-width="1"/>
+  <line x1="8" y1="130" x2="132" y2="130" stroke="#60a5fa" stroke-width="0.8"/>
+  <line x1="8" y1="152" x2="132" y2="152" stroke="#1e3a8a" stroke-width="0.8"/>
+</svg>

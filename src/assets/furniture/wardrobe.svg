@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wardrobeWood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="doorShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <filter id="wardrobeShadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Wardrobe Outer Casing -->
+  <rect x="3" y="4" width="114" height="52" rx="4" fill="url(#wardrobeWood)" stroke="#0f172a" stroke-width="1.5" filter="url(#wardrobeShadow)"/>
+
+  <!-- Top View: Sliding Doors & Track -->
+  <!-- Back Track -->
+  <line x1="6" y1="12" x2="114" y2="12" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Left Sliding Door -->
+  <rect x="6" y="8" width="56" height="8" rx="2" fill="url(#doorShine)" stroke="#334155" stroke-width="1"/>
+  <rect x="12" y="10" width="8" height="4" rx="1" fill="#0f172a"/>
+
+  <!-- Right Sliding Door (Slightly offset track) -->
+  <rect x="58" y="14" width="56" height="8" rx="2" fill="url(#doorShine)" stroke="#334155" stroke-width="1"/>
+  <rect x="100" y="16" width="8" height="4" rx="1" fill="#0f172a"/>
+
+  <!-- Interior Hanging Rails & Shelves Preview (Top-down) -->
+  <rect x="8" y="26" width="104" height="26" rx="2" fill="#334155" fill-opacity="0.5"/>
+  <line x1="12" y1="38" x2="60" y2="38" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="68" y1="38" x2="108" y2="38" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="64" y1="26" x2="64" y2="52" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

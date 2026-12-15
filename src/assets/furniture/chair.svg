@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" width="100%" height="100%">
+  <defs>
+    <linearGradient id="chairUpholstery" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <filter id="cShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Wooden Frame Base / Legs Preview -->
+  <rect x="4" y="4" width="37" height="37" rx="6" fill="#78350f" filter="url(#cShadow)"/>
+
+  <!-- Curved Backrest -->
+  <path d="M 5 6 C 14 3, 31 3, 40 6 C 41 12, 40 16, 38 16 C 28 14, 17 14, 7 16 C 5 16, 4 12, 5 6 Z" fill="#92400e" stroke="#451a03" stroke-width="0.8"/>
+
+  <!-- Padded Seat Cushion -->
+  <rect x="6" y="14" width="33" height="26" rx="5" fill="url(#chairUpholstery)" stroke="#1e40af" stroke-width="1"/>
+  <rect x="8" y="16" width="29" height="22" rx="4" fill="none" stroke="#93c5fd" stroke-width="0.8" stroke-opacity="0.6"/>
+</svg>

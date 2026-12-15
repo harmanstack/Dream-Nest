@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="100%" height="100%">
+  <defs>
+    <linearGradient id="chairBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#254b7d"/>
+      <stop offset="100%" stop-color="#1a355b"/>
+    </linearGradient>
+    <linearGradient id="chairCushion" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b6da7"/>
+      <stop offset="100%" stop-color="#2a5282"/>
+    </linearGradient>
+    <filter id="chairShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Armchair Base Frame -->
+  <rect x="4" y="4" width="62" height="62" rx="10" fill="url(#chairBody)" stroke="#142642" stroke-width="1.5" filter="url(#chairShadow)"/>
+
+  <!-- Curved Backrest -->
+  <path d="M 12 6 C 25 3, 45 3, 58 6 C 62 10, 62 20, 60 25 C 45 23, 25 23, 10 25 C 8 20, 8 10, 12 6 Z" fill="#1e3e68" stroke="#12243d" stroke-width="1"/>
+
+  <!-- Left Armrest -->
+  <rect x="5" y="10" width="13" height="52" rx="5" fill="#2d588e" stroke="#12243d" stroke-width="1"/>
+  <line x1="11" y1="14" x2="11" y2="56" stroke="#487cb8" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Right Armrest -->
+  <rect x="52" y="10" width="13" height="52" rx="5" fill="#2d588e" stroke="#12243d" stroke-width="1"/>
+  <line x1="59" y1="14" x2="59" y2="56" stroke="#487cb8" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Seat Cushion -->
+  <rect x="18" y="25" width="34" height="38" rx="5" fill="url(#chairCushion)" stroke="#1a365d" stroke-width="1"/>
+  <rect x="20" y="27" width="30" height="34" rx="4" fill="none" stroke="#528bc9" stroke-width="0.8" stroke-opacity="0.6"/>
+
+  <!-- Cushion Tufting Button -->
+  <circle cx="35" cy="44" r="1.5" fill="#172e4f"/>
+</svg>

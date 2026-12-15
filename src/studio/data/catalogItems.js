@@ -1,4 +1,6 @@
-export const CATALOG_ITEMS = [
+import { getFurnitureImage } from './furnitureImages';
+
+const RAW_CATALOG_ITEMS = [
   // --- Living Room ---
   {
     type: 'sofa',
@@ -139,16 +141,16 @@ export const CATALOG_ITEMS = [
     type: 'door',
     name: 'Door',
     category: 'structure',
-    defaultWidth: 100,
-    defaultHeight: 25,
+    defaultWidth: 60,
+    defaultHeight: 60,
     minWidth: 40,
-    minHeight: 20,
+    minHeight: 40,
     color: '#ea580c',
     borderColor: '#c2410c',
     textColor: '#ffffff',
     iconName: 'DoorOpen',
     label: 'DOOR',
-    description: 'Standard room entry door',
+    description: '90-degree architectural interior swing door',
   },
   {
     type: 'window',
@@ -179,8 +181,73 @@ export const CATALOG_ITEMS = [
     iconName: 'Bath',
     label: 'BATHROOM',
     description: 'Bathroom fixtures suite',
+  },
+  {
+    type: 'armchair',
+    name: 'Armchair',
+    category: 'living',
+    defaultWidth: 70,
+    defaultHeight: 70,
+    minWidth: 40,
+    minHeight: 40,
+    color: '#2563eb',
+    borderColor: '#1d4ed8',
+    textColor: '#ffffff',
+    iconName: 'Armchair',
+    label: 'ARMCHAIR',
+    description: 'Single-seater ergonomic accent armchair',
+  },
+  {
+    type: 'bedside-table',
+    name: 'Bedside Table',
+    category: 'bedroom',
+    defaultWidth: 45,
+    defaultHeight: 45,
+    minWidth: 40,
+    minHeight: 40,
+    color: '#b45309',
+    borderColor: '#92400e',
+    textColor: '#ffffff',
+    iconName: 'Box',
+    label: 'BEDSIDE TABLE',
+    description: 'Compact nightstand with drawer & table lamp',
+  },
+  {
+    type: 'lamp',
+    name: 'Lamp',
+    category: 'bedroom',
+    defaultWidth: 40,
+    defaultHeight: 40,
+    minWidth: 40,
+    minHeight: 40,
+    color: '#f59e0b',
+    borderColor: '#d97706',
+    textColor: '#ffffff',
+    iconName: 'Disc',
+    label: 'LAMP',
+    description: 'Tripod standing floor lamp with ambient glow',
+  },
+  {
+    type: 'refrigerator',
+    name: 'Refrigerator',
+    category: 'kitchen',
+    defaultWidth: 60,
+    defaultHeight: 60,
+    minWidth: 40,
+    minHeight: 40,
+    color: '#475569',
+    borderColor: '#334155',
+    textColor: '#ffffff',
+    iconName: 'Box',
+    label: 'FRIDGE',
+    description: 'Stainless steel French-door smart refrigerator',
   }
 ];
+
+export const CATALOG_ITEMS = RAW_CATALOG_ITEMS.map((item) => ({
+  ...item,
+  image: getFurnitureImage(item.type),
+}));
 
 export const CATEGORIES = [
   { id: 'all', label: 'All Elements' },

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 45" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tvConsole" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="screenGloss" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="40%" stop-color="#1e293b"/>
+      <stop offset="60%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="tvShadow" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Console Cabinet Frame -->
+  <rect x="3" y="4" width="134" height="37" rx="4" fill="url(#tvConsole)" stroke="#1e293b" stroke-width="1.5" filter="url(#tvShadow)"/>
+
+  <!-- Cabinet Drawers/Sections -->
+  <line x1="45" y1="5" x2="45" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="95" y1="5" x2="95" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Drawer Handles -->
+  <rect x="20" y="38" width="12" height="2" rx="1" fill="#94a3b8"/>
+  <rect x="64" y="38" width="18" height="2" rx="1" fill="#94a3b8"/>
+  <rect x="108" y="38" width="12" height="2" rx="1" fill="#94a3b8"/>
+
+  <!-- Soundbar / Shelf -->
+  <rect x="30" y="27" width="80" height="7" rx="2" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+  <circle cx="70" cy="30.5" r="1" fill="#38bdf8"/>
+
+  <!-- TV Base Stand -->
+  <rect x="52" y="14" width="36" height="8" rx="2" fill="#64748b" stroke="#1e293b" stroke-width="0.8"/>
+
+  <!-- Flat TV Screen (Top-Down Profile) -->
+  <rect x="14" y="8" width="112" height="6" rx="2" fill="url(#screenGloss)" stroke="#020617" stroke-width="1.2"/>
+
+  <!-- Power LED Indicator -->
+  <circle cx="120" cy="11" r="1" fill="#22c55e"/>
+
+  <!-- Decorative Plant / Speaker on side -->
+  <circle cx="15" cy="28" r="4" fill="#059669" stroke="#047857" stroke-width="0.5"/>
+  <circle cx="125" cy="28" r="4" fill="#1e293b" stroke="#475569" stroke-width="0.8"/>
+</svg>
