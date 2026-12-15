@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 25" width="100%" height="100%">
+  <!-- Wall Cutout / Opening Endcaps -->
+  <rect x="2" y="3" width="6" height="19" fill="#1e293b"/>
+  <rect x="72" y="3" width="6" height="19" fill="#1e293b"/>
+
+  <!-- Window Sill & Frame -->
+  <rect x="8" y="5" width="64" height="15" rx="1" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+
+  <!-- Double Glazing Panes -->
+  <line x1="8" y1="9" x2="72" y2="9" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="8" y1="16" x2="72" y2="16" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <!-- Center Mullion Bracket -->
+  <rect x="38" y="5" width="4" height="15" fill="#475569"/>
+</svg>

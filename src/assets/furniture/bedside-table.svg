@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" width="100%" height="100%">
+  <defs>
+    <linearGradient id="nightstandWood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="60%" stop-color="#fde047" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </radialGradient>
+    <filter id="nsShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Table Body -->
+  <rect x="3" y="3" width="39" height="39" rx="4" fill="url(#nightstandWood)" stroke="#475569" stroke-width="1.2" filter="url(#nsShadow)"/>
+
+  <!-- Drawer Edge -->
+  <line x1="6" y1="36" x2="39" y2="36" stroke="#475569" stroke-width="1"/>
+  <rect x="18" y="37" width="9" height="2" rx="1" fill="#334155"/>
+
+  <!-- Tabletop Items: Book & Mini Lamp -->
+  <rect x="6" y="8" width="14" height="18" rx="1" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.8"/>
+  <line x1="13" y1="8" x2="13" y2="26" stroke="#1e40af" stroke-width="0.8"/>
+
+  <!-- Mini Lamp Top-down -->
+  <circle cx="30" cy="18" r="8" fill="url(#lampGlow)" stroke="#a16207" stroke-width="1"/>
+  <circle cx="30" cy="18" r="3" fill="#ffffff" stroke="#eab308" stroke-width="0.8"/>
+</svg>

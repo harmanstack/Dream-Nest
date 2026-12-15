@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 80" width="100%" height="100%">
+  <defs>
+    <linearGradient id="diningWood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="50%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <filter id="dtShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Table Planks / Top -->
+  <rect x="4" y="4" width="122" height="72" rx="6" fill="url(#diningWood)" stroke="#451a03" stroke-width="1.5" filter="url(#dtShadow)"/>
+
+  <!-- Wood Plank Grooves -->
+  <line x1="4" y1="22" x2="126" y2="22" stroke="#5b21b6" stroke-opacity="0.2" stroke-width="0.8"/>
+  <line x1="4" y1="40" x2="126" y2="40" stroke="#5b21b6" stroke-opacity="0.2" stroke-width="0.8"/>
+  <line x1="4" y1="58" x2="126" y2="58" stroke="#5b21b6" stroke-opacity="0.2" stroke-width="0.8"/>
+
+  <!-- Center Table Runner -->
+  <rect x="25" y="4" width="80" height="72" fill="#f8fafc" fill-opacity="0.15" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+
+  <!-- Centerpiece Floral / Bowl -->
+  <ellipse cx="65" cy="40" rx="14" ry="9" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <circle cx="62" cy="40" r="3" fill="#22c55e"/>
+  <circle cx="68" cy="39" r="3.5" fill="#16a34a"/>
+  <circle cx="65" cy="42" r="2.5" fill="#e11d48"/>
+
+  <!-- 6 Placemats -->
+  <!-- Top 3 -->
+  <rect x="16" y="8" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="29" cy="15.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+
+  <rect x="52" y="8" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="65" cy="15.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+
+  <rect x="88" y="8" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="101" cy="15.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+
+  <!-- Bottom 3 -->
+  <rect x="16" y="57" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="29" cy="64.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+
+  <rect x="52" y="57" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="65" cy="64.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+
+  <rect x="88" y="57" width="26" height="15" rx="2" fill="#fed7aa" fill-opacity="0.4" stroke="#d97706" stroke-width="0.6"/>
+  <circle cx="101" cy="64.5" r="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+</svg>

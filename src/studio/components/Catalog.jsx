@@ -128,14 +128,23 @@ export const Catalog = ({ onAddItem, onDragStart }) => {
               <div className="flex items-center gap-3">
                 {/* Element preview icon block */}
                 <div
-                  className="w-10 h-10 rounded-lg flex items-center justify-center border transition-transform group-hover:scale-105 shadow-xs"
+                  className="w-12 h-11 rounded-lg flex items-center justify-center border p-1.5 transition-transform group-hover:scale-105 shadow-xs shrink-0"
                   style={{
-                    backgroundColor: `${item.color}15`,
-                    borderColor: `${item.borderColor}50`,
+                    backgroundColor: item.image ? '#f8fafc' : `${item.color}15`,
+                    borderColor: item.image ? '#e2e8f0' : `${item.borderColor}50`,
                     color: item.borderColor,
                   }}
                 >
-                  {getIcon(item.iconName, 'w-5 h-5')}
+                  {item.image ? (
+                    <img
+                      src={item.image}
+                      alt={item.name}
+                      className="w-full h-full object-contain pointer-events-none select-none"
+                      draggable={false}
+                    />
+                  ) : (
+                    getIcon(item.iconName, 'w-5 h-5')
+                  )}
                 </div>
 
                 <div className="flex-1 min-w-0">

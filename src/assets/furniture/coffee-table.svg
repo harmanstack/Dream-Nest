@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 50" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tableWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfbb89"/>
+      <stop offset="50%" stop-color="#c89d66"/>
+      <stop offset="100%" stop-color="#a67c48"/>
+    </linearGradient>
+    <linearGradient id="glassReflection" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tableShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Wooden Frame / Rim -->
+  <rect x="3" y="3" width="74" height="44" rx="10" fill="url(#tableWood)" stroke="#785325" stroke-width="1.5" filter="url(#tableShadow)"/>
+
+  <!-- Inset Glass Area -->
+  <rect x="8" y="7" width="64" height="36" rx="6" fill="#e8f3fc" fill-opacity="0.85" stroke="#99b6d4" stroke-width="1"/>
+
+  <!-- Glass Diagonal Sheen/Reflection -->
+  <polygon points="12,8 35,8 20,41 12,41" fill="url(#glassReflection)"/>
+
+  <!-- Decorative Tabletop Book / Tray -->
+  <rect x="42" y="14" width="18" height="12" rx="1" fill="#3b82f6" stroke="#1e40af" stroke-width="0.8"/>
+  <line x1="51" y1="14" x2="51" y2="26" stroke="#1d4ed8" stroke-width="0.8"/>
+  <circle cx="28" cy="28" r="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <circle cx="28" cy="28" r="2.5" fill="#ca8a04" stroke="#a16207" stroke-width="0.5"/>
+</svg>

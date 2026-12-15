@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 65" width="100%" height="100%">
+  <defs>
+    <linearGradient id="countertop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="sinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <filter id="kcShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Countertop Slab -->
+  <rect x="3" y="4" width="134" height="57" rx="4" fill="url(#countertop)" stroke="#94a3b8" stroke-width="1.5" filter="url(#kcShadow)"/>
+
+  <!-- Induction Cooktop (Left side) -->
+  <rect x="10" y="10" width="48" height="45" rx="3" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <!-- 4 Burners -->
+  <circle cx="23" cy="22" r="8" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="23" cy="22" r="3" fill="#ef4444"/>
+
+  <circle cx="45" cy="22" r="6" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="45" cy="22" r="2.5" fill="#ef4444"/>
+
+  <circle cx="23" cy="42" r="6" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="23" cy="42" r="2.5" fill="#ef4444"/>
+
+  <circle cx="45" cy="42" r="8" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="45" cy="42" r="3" fill="#ef4444"/>
+
+  <!-- Prep/Cutting Board (Middle) -->
+  <rect x="64" y="12" width="22" height="41" rx="2" fill="#d97706" fill-opacity="0.3" stroke="#b45309" stroke-width="0.8"/>
+  <line x1="75" y1="16" x2="75" y2="48" stroke="#b45309" stroke-width="0.5"/>
+
+  <!-- Dual Undermount Stainless Steel Sink (Right side) -->
+  <rect x="91" y="10" width="41" height="45" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <!-- Left basin -->
+  <rect x="94" y="13" width="16" height="39" rx="2" fill="url(#sinkGrad)"/>
+  <circle cx="102" cy="32" r="2.5" fill="#cbd5e1" stroke="#334155" stroke-width="0.5"/>
+  <!-- Right basin -->
+  <rect x="113" y="13" width="16" height="39" rx="2" fill="url(#sinkGrad)"/>
+  <circle cx="121" cy="32" r="2.5" fill="#cbd5e1" stroke="#334155" stroke-width="0.5"/>
+
+  <!-- Gooseneck Swivel Faucet in center -->
+  <circle cx="111" cy="11" r="3" fill="#cbd5e1" stroke="#475569" stroke-width="0.8"/>
+  <line x1="111" y1="11" x2="111" y2="24" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+</svg>

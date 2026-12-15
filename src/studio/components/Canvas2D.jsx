@@ -216,66 +216,109 @@ export const Canvas2D = ({
         backgroundImage: 'radial-gradient(circle at center, #ffffff 0%, #eef4ff 100%)',
       }}
     >
-      {/* Scaled Canvas Container */}
+      {/* Scaled Canvas Container with Architectural Rulers */}
       <div
-        ref={canvasRef}
-        onDragOver={handleDragOver}
-        onDrop={handleDrop}
-        className="relative bg-white shadow-[0_10px_35px_rgba(37,99,235,0.08)] border-2 border-[#cbd5e1] rounded-2xl transition-transform origin-center shrink-0"
+        className="relative transition-transform origin-center shrink-0"
         style={{
           width: `${canvasWidth}px`,
           height: `${canvasHeight}px`,
           transform: `scale(${zoom})`,
         }}
       >
-        {/* Architectural 20px / 100px Blueprint Grid Pattern (Crisp Light Theme) */}
+        {/* Top Architectural Ruler (100px = 1.0m) */}
+        <div className="pointer-events-none absolute -top-6 left-0 right-0 h-5 flex items-center justify-between px-1 border-b border-[#cbd5e1] font-mono text-[10px] font-bold text-[#64748b] select-none">
+          <span>0m</span>
+          <span>2.5m</span>
+          <span>5.0m</span>
+          <span>7.5m</span>
+          <span>10.0m</span>
+        </div>
+
+        {/* Left Architectural Ruler */}
+        <div className="pointer-events-none absolute top-0 bottom-0 -left-9 w-8 flex flex-col justify-between py-1 pr-1.5 border-r border-[#cbd5e1] font-mono text-[10px] font-bold text-[#64748b] text-right select-none">
+          <span>0m</span>
+          <span>1.6m</span>
+          <span>3.2m</span>
+          <span>4.9m</span>
+          <span>6.5m</span>
+        </div>
+
         <div
-          className="absolute inset-0 pointer-events-none rounded-2xl overflow-hidden grid-bg-layer"
-          style={{
-            backgroundImage: `
-              linear-gradient(#f1f5f9 1px, transparent 1px),
-              linear-gradient(90deg, #f1f5f9 1px, transparent 1px),
-              linear-gradient(#dbeafe 1px, transparent 1px),
-              linear-gradient(90deg, #dbeafe 1px, transparent 1px)
-            `,
-            backgroundSize: '20px 20px, 20px 20px, 100px 100px, 100px 100px',
-          }}
-        />
-
-        {/* Perimeter Rulers / Dimensions Tag */}
-        <div className="absolute top-2 left-3 font-mono text-[10px] text-[#64748b] pointer-events-none uppercase tracking-wider flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#2563eb] animate-pulse" />
-          <span>Origin (0,0) • 20px Grid • 10px Snap</span>
-        </div>
-
-        <div className="absolute bottom-2 right-3 font-mono text-[10px] text-[#64748b] pointer-events-none font-semibold">
-          {canvasWidth} × {canvasHeight} px
-        </div>
-
-        {/* Render Floor Plan Elements (DIV boxes with full interactivity) */}
-        {elements.map((element) => (
-          <ElementRenderer
-            key={element.id}
-            element={element}
-            isSelected={element.id === selectedId}
-            onSelect={(id) => onSelect(id)}
-            onStartDrag={handleStartDrag}
-            onStartResize={handleStartResize}
-            onRotateClick={onRotateClick}
+          ref={canvasRef}
+          onDragOver={handleDragOver}
+          onDrop={handleDrop}
+          className="relative w-full h-full bg-[#fafcff] shadow-[0_10px_35px_rgba(37,99,235,0.08)] border-[3px] border-[#1e293b] rounded-lg"
+        >
+          {/* Architectural 20px / 100px Blueprint Grid Pattern (Crisp Light Theme) */}
+          <div
+            className="absolute inset-0 pointer-events-none rounded-md overflow-hidden grid-bg-layer"
+            style={{
+              backgroundImage: `
+                linear-gradient(#f1f5f9 1px, transparent 1px),
+                linear-gradient(90deg, #f1f5f9 1px, transparent 1px),
+                linear-gradient(#dbeafe 1px, transparent 1px),
+                linear-gradient(90deg, #dbeafe 1px, transparent 1px)
+              `,
+              backgroundSize: '20px 20px, 20px 20px, 100px 100px, 100px 100px',
+            }}
           />
-        ))}
 
-        {/* Empty Canvas Prompt */}
-        {elements.length === 0 && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-[#64748b] space-y-2">
-            <div className="p-6 rounded-2xl bg-white/90 border border-[#dbeafe] text-center max-w-sm shadow-md">
-              <h3 className="font-bold text-[#172554] text-sm mb-1">Canvas is empty</h3>
-              <p className="text-xs text-[#64748b]">
-                Drag and drop furniture or structural elements from the left panel onto this blueprint canvas.
-              </p>
-            </div>
+          {/* Architectural Wall Corner Brackets */}
+          <div className="pointer-events-none absolute top-1 left-1 w-3.5 h-3.5 border-t-[3px] border-l-[3px] border-[#0f172a] z-[5]" />
+          <div className="pointer-events-none absolute top-1 right-1 w-3.5 h-3.5 border-t-[3px] border-r-[3px] border-[#0f172a] z-[5]" />
+          <div className="pointer-events-none absolute bottom-1 left-1 w-3.5 h-3.5 border-b-[3px] border-l-[3px] border-[#0f172a] z-[5]" />
+          <div className="pointer-events-none absolute bottom-1 right-1 w-3.5 h-3.5 border-b-[3px] border-r-[3px] border-[#0f172a] z-[5]" />
+
+          {/* Perimeter Rulers / Dimensions Tag */}
+          <div className="absolute top-2.5 left-3.5 font-mono text-[10px] text-[#64748b] pointer-events-none uppercase tracking-wider flex items-center gap-2 z-[5]">
+            <span className="w-2 h-2 rounded-full bg-[#2563eb] animate-pulse" />
+            <span>Origin (0,0) • 20px Grid • 10px Snap</span>
           </div>
-        )}
+
+          {/* North Compass Indicator */}
+          <div
+            className="pointer-events-none absolute top-3 right-3.5 w-8 h-8 rounded-full bg-white/90 border border-[#cbd5e1] flex flex-col items-center justify-center shadow-xs z-[5]"
+            title="Orientation: North"
+          >
+            <span className="text-[#ef4444] text-[10px] leading-none">▲</span>
+            <span className="text-[#1e293b] text-[9px] font-extrabold leading-none">N</span>
+          </div>
+
+          {/* Scale Legend */}
+          <div className="pointer-events-none absolute bottom-2.5 left-3.5 flex items-center gap-2 text-[10px] font-bold text-[#64748b] bg-white/90 px-2 py-1 rounded border border-[#e2e8f0] z-[5]">
+            <span className="w-5 h-[3px] bg-[#2563eb] border border-[#1d4ed8] inline-block" />
+            <span>1 Grid = 20cm</span>
+          </div>
+
+          <div className="absolute bottom-2.5 right-3.5 font-mono text-[10px] text-[#64748b] pointer-events-none font-semibold z-[5]">
+            {canvasWidth} × {canvasHeight} px
+          </div>
+
+          {/* Render Floor Plan Elements */}
+          {elements.map((element) => (
+            <ElementRenderer
+              key={element.id}
+              element={element}
+              isSelected={element.id === selectedId}
+              onSelect={(id) => onSelect(id)}
+              onStartDrag={handleStartDrag}
+              onStartResize={handleStartResize}
+              onRotateClick={onRotateClick}
+            />
+          ))}
+
+          {/* Empty Canvas Prompt */}
+          {elements.length === 0 && (
+            <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-[#64748b] space-y-2">
+              <div className="p-6 rounded-2xl bg-white/90 border border-[#dbeafe] text-center max-w-sm shadow-md">
+                <h3 className="font-bold text-[#172554] text-sm mb-1">Canvas is empty</h3>
+                <p className="text-xs text-[#64748b]">
+                  Drag and drop furniture or structural elements from the left panel onto this blueprint canvas.
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );
