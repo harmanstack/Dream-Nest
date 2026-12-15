@@ -131,12 +131,6 @@ function Projects() {
           <span>Projects</span>
           <span className="sidebar-count">{projects.length}</span>
         </button>
-        <button className="sidebar-link" onClick={() => navigate('/studio')} type="button">
-          <LayoutGrid size={18} />
-          <span>Open studio</span>
-        </button>
-        
-        
         <button
           className="sidebar-link"
           onClick={() => navigate('/templates')}
