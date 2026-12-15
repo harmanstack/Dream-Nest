@@ -6,6 +6,7 @@ export default defineConfig({
   base: './',
   test: {
     environment: 'jsdom',
+    setupFiles: './src/test/setup.js',
     environmentOptions: {
       jsdom: {
         url: 'http://localhost/',
