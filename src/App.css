@@ -26,12 +26,13 @@
 
 * {
   margin: 0;
-  padding: 2;
+  padding: 0;
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -42,6 +43,7 @@ body {
   color: #172554;
 
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 button {
@@ -2750,5 +2752,396 @@ img {
 
   .login-screen .login-form-card {
     padding: 37px 25px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE REFINEMENTS
+========================================================= */
+
+.nav-menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: #ffffff;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-menu-toggle span {
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: #172554;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-menu-toggle.is-open span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-menu-toggle.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-menu-toggle.is-open span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    min-height: 72px;
+    height: auto;
+    padding: 12px 5%;
+  }
+
+  .nav-menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    max-height: calc(100vh - 72px);
+    overflow-y: auto;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 5% 18px;
+    border-bottom: 1px solid #dbeafe;
+    background: #ffffff;
+    box-shadow: 0 18px 30px rgba(30, 64, 175, 0.10);
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .nav-links a {
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 8px;
+  }
+
+  .nav-links .login-nav-button,
+  .nav-links .nav-button {
+    margin: 2px 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    width: min(90%, 860px);
+    gap: 48px;
+  }
+
+  .hero-content {
+    max-width: 760px;
+  }
+
+  .preview {
+    width: 100%;
+    max-width: 760px;
+  }
+
+  .about-grid,
+  .technology-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    margin: 48px auto 72px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 10vw, 56px);
+  }
+
+  .hero-content > p {
+    margin-top: 22px;
+  }
+
+  .hero-buttons {
+    margin-top: 28px;
+  }
+
+  .steps-grid,
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-grid,
+  .technology-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-hero,
+  .contact-hero {
+    width: 90%;
+  }
+
+  .about-grid,
+  .technology,
+  .contact-grid {
+    width: 90%;
+  }
+
+  .cta {
+    padding: 50px 24px;
+  }
+
+  .preview {
+    height: 430px;
+  }
+
+  .room {
+    height: 320px;
+  }
+
+  .left-wall,
+  .right-wall {
+    width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    min-height: 64px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo-icon {
+    font-size: 26px;
+  }
+
+  .nav-links {
+    max-height: calc(100vh - 64px);
+  }
+
+  .hero {
+    width: calc(100% - 32px);
+    margin: 36px auto 56px;
+    gap: 36px;
+  }
+
+  .eyebrow {
+    max-width: 100%;
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    margin-top: 20px;
+    font-size: clamp(36px, 11vw, 44px);
+    line-height: 1.02;
+    letter-spacing: -1.8px;
+  }
+
+  .hero-content > p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .stats {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .stats div {
+    align-items: flex-start;
+  }
+
+  .preview {
+    height: 330px;
+  }
+
+  .preview-bottom {
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .room {
+    height: 245px;
+  }
+
+  .left-wall,
+  .right-wall {
+    width: 170px;
+  }
+
+  .sofa {
+    width: 92px;
+    height: 55px;
+    left: 20%;
+    top: 150px;
+  }
+
+  .table {
+    width: 90px;
+    height: 50px;
+    right: 13%;
+    top: 165px;
+  }
+
+  .rug {
+    bottom: 10px;
+  }
+
+  .steps-section,
+  .features-section,
+  .cta,
+  .about-grid,
+  .technology,
+  .contact-grid,
+  .about-hero,
+  .contact-hero {
+    width: calc(100% - 32px);
+  }
+
+  .steps-section,
+  .features-section {
+    margin-bottom: 64px;
+  }
+
+  .steps-grid,
+  .features-grid,
+  .about-grid,
+  .technology-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2,
+  .features-heading h2,
+  .cta h2,
+  .technology h2 {
+    font-size: clamp(28px, 8vw, 34px);
+  }
+
+  .section-heading h2 br {
+    display: none;
+  }
+
+  .step-card,
+  .feature-card,
+  .about-card {
+    min-height: 0;
+  }
+
+  .cta {
+    margin-bottom: 64px;
+    padding: 40px 18px;
+  }
+
+  .cta .primary-button {
+    width: 100%;
+  }
+
+  .about-page,
+  .contact-page {
+    padding-bottom: 64px;
+  }
+
+  .about-hero,
+  .contact-hero {
+    margin: 36px auto 40px;
+  }
+
+  .about-hero h1,
+  .contact-hero h1 {
+    font-size: clamp(36px, 11vw, 44px);
+    letter-spacing: -2px;
+  }
+
+  .about-hero p,
+  .contact-hero p {
+    font-size: 16px;
+  }
+
+  .technology {
+    margin-top: 56px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 24px 18px;
+  }
+
+  .contact-item {
+    align-items: flex-start;
+  }
+
+  .contact-item strong {
+    overflow-wrap: anywhere;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    min-width: 0;
+  }
+
+  .contact-form .primary-button {
+    width: 100%;
+  }
+
+  .login-screen .login-form-area {
+    padding: 12px;
+  }
+
+  .login-screen .login-form-card {
+    max-width: 100%;
+    padding: 32px 18px 24px;
+  }
+
+  .login-form-card .login-heading h2 {
+    padding-right: 28px;
+    font-size: 28px;
+  }
+
+  .login-field input {
+    min-height: 48px;
+  }
+
+  .login-password-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .login-main-button,
+  .login-back,
+  .login-close {
+    min-height: 44px;
   }
 }

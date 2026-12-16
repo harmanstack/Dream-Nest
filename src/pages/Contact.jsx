@@ -1,9 +1,13 @@
+import Navbar from "../components/Navbar";
+
 // ========================================
 // DREAMNEST CONTACT PAGE
 // ========================================
 
 function Contact() {
   return (
+    <>
+    <Navbar />
     <div className="contact-page">
 
       {/* ========================================
@@ -167,6 +171,7 @@ function Contact() {
       </section>
 
     </div>
+    </>
   );
 }
 
