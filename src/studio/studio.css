@@ -87,6 +87,10 @@
 }
 
 @media (max-width: 768px) {
+  .studio-editor [role="alert"] {
+    top: 108px;
+  }
+
   .studio-header {
     height: 56px;
   }

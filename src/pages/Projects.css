@@ -955,7 +955,7 @@
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .projects-sidebar {
     position: sticky;
     inset: 0 auto auto 0;
