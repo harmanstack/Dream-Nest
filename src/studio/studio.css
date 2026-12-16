@@ -57,3 +57,185 @@
 .element-selected-ring {
   animation: select-pulse 2s infinite ease-in-out;
 }
+
+.studio-panel-toggle {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .studio-header {
+    height: 60px;
+    padding-inline: 12px;
+  }
+
+  .studio-toolbar {
+    height: 48px;
+    padding-inline: 8px;
+  }
+
+  .studio-catalog {
+    width: 240px;
+  }
+
+  .studio-properties {
+    width: 240px;
+  }
+
+  .studio-canvas {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .studio-header {
+    height: 56px;
+  }
+
+  .studio-header > div:first-child > div:nth-child(2),
+  .studio-header > div:first-child > div:nth-child(3) {
+    display: none;
+  }
+
+  .studio-header button {
+    min-height: 44px;
+  }
+
+  .studio-toolbar {
+    height: auto;
+    min-height: 52px;
+    overflow-x: auto;
+  }
+
+  .studio-toolbar button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .studio-panel-toggle {
+    position: absolute;
+    bottom: 12px;
+    z-index: 60;
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 12px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #1e40af;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(30, 64, 175, 0.16);
+  }
+
+  .studio-catalog-toggle {
+    left: 12px;
+  }
+
+  .studio-properties-toggle {
+    right: 12px;
+  }
+
+  .studio-catalog,
+  .studio-properties {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 55;
+    width: min(88vw, 320px);
+    transition: transform 0.24s ease;
+  }
+
+  .studio-catalog {
+    left: 0;
+    transform: translateX(-105%);
+  }
+
+  .studio-properties {
+    right: 0;
+    transform: translateX(105%);
+  }
+
+  .studio-editor.mobile-catalog-open .studio-catalog {
+    transform: translateX(0);
+  }
+
+  .studio-editor.mobile-properties-open .studio-properties {
+    transform: translateX(0);
+  }
+
+  .studio-canvas {
+    padding: 56px 12px 64px;
+  }
+
+  .studio-canvas [id^="element-"] {
+    touch-action: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-header {
+    height: 52px;
+    padding-inline: 8px;
+  }
+
+  .studio-header h1,
+  .studio-header .studio-header-tag,
+  .studio-header [title="Reset to starter layout"] span,
+  .studio-header [title="Clear all canvas items"] span {
+    display: none;
+  }
+
+  .studio-header button {
+    width: 44px;
+    padding-inline: 0;
+    justify-content: center;
+  }
+
+  .studio-header button[title="Back to DreamNest Homepage"] {
+    width: 44px;
+  }
+
+  .studio-header button[title="Back to DreamNest Homepage"] span {
+    display: none;
+  }
+
+  .studio-toolbar {
+    min-height: 48px;
+  }
+
+  .studio-toolbar > div:first-child {
+    gap: 4px;
+  }
+
+  .studio-toolbar > div:first-child > div,
+  .studio-toolbar > div:last-child > div:first-of-type {
+    display: none;
+  }
+
+  .studio-toolbar button {
+    padding-inline: 8px;
+  }
+
+  .studio-catalog,
+  .studio-properties {
+    width: min(92vw, 300px);
+  }
+
+  .studio-panel-toggle {
+    bottom: 8px;
+  }
+
+  .studio-catalog-toggle {
+    left: 8px;
+  }
+
+  .studio-properties-toggle {
+    right: 8px;
+  }
+
+  .studio-canvas {
+    padding: 48px 8px 58px;
+  }
+}

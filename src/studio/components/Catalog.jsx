@@ -65,7 +65,7 @@ export const Catalog = ({ onAddItem, onDragStart }) => {
   });
 
   return (
-    <aside className="w-80 bg-white border-r border-[#dbeafe] flex flex-col h-full z-20 select-none shrink-0 shadow-xs">
+    <aside className="studio-catalog w-80 bg-white border-r border-[#dbeafe] flex flex-col h-full z-20 select-none shrink-0 shadow-xs">
       {/* Catalog Header */}
       <div className="p-4 border-b border-[#dbeafe] bg-[#f8fbff]">
         <div className="flex items-center justify-between mb-3">

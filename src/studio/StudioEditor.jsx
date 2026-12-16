@@ -20,6 +20,8 @@ export function StudioEditor({
   const [snapToGrid, setSnapToGrid] = useState(true);
   const [isShortcutsOpen, setIsShortcutsOpen] = useState(false);
   const [saveError, setSaveError] = useState('');
+  const [mobileCatalogOpen, setMobileCatalogOpen] = useState(false);
+  const [mobilePropertiesOpen, setMobilePropertiesOpen] = useState(false);
 
   const canvasWidth = 1000;
   const canvasHeight = 650;
@@ -222,7 +224,7 @@ export function StudioEditor({
   ]);
 
   return (
-    <div className="flex flex-col h-screen w-screen bg-[#f4f8ff] text-[#172554] overflow-hidden select-none font-sans fixed inset-0 z-50">
+    <div className={`studio-editor flex flex-col h-[100svh] w-screen bg-[#f4f8ff] text-[#172554] overflow-hidden select-none font-sans fixed inset-0 z-50${mobileCatalogOpen ? ' mobile-catalog-open' : ''}${mobilePropertiesOpen ? ' mobile-properties-open' : ''}`}>
       {/* Top Header */}
       <Header
         elements={elements}
@@ -262,6 +264,24 @@ export function StudioEditor({
 
       {/* Main Studio Workspace Layout (LEFT Catalog, CENTER Canvas, RIGHT Properties) */}
       <div className="flex-1 flex overflow-hidden relative">
+        <button
+          type="button"
+          className="studio-panel-toggle studio-catalog-toggle"
+          onClick={() => setMobileCatalogOpen((open) => !open)}
+          aria-expanded={mobileCatalogOpen}
+          aria-label="Toggle furniture catalog"
+        >
+          Elements
+        </button>
+        <button
+          type="button"
+          className="studio-panel-toggle studio-properties-toggle"
+          onClick={() => setMobilePropertiesOpen((open) => !open)}
+          aria-expanded={mobilePropertiesOpen}
+          aria-label="Toggle properties panel"
+        >
+          Properties
+        </button>
         {/* LEFT: Element Library */}
         <Catalog
           onAddItem={handleAddItemFromCatalog}

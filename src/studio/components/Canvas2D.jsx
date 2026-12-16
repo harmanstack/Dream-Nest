@@ -104,7 +104,7 @@ export const Canvas2D = ({
 
   // Global Mouse Move / Up for Drag and Resize operations
   useEffect(() => {
-    const handleMouseMove = (e) => {
+    const handlePointerMove = (e) => {
       // 1. Moving Element
       if (draggingId) {
         const elem = elements.find((el) => el.id === draggingId);
@@ -159,7 +159,7 @@ export const Canvas2D = ({
       }
     };
 
-    const handleMouseUp = () => {
+    const handlePointerUp = () => {
       if (draggingId) {
         const elem = elements.find((el) => el.id === draggingId);
         if (elem && dragStartRef.current.hasMoved) {
@@ -178,13 +178,15 @@ export const Canvas2D = ({
     };
 
     if (draggingId || resizingId) {
-      window.addEventListener('mousemove', handleMouseMove);
-      window.addEventListener('mouseup', handleMouseUp);
+      window.addEventListener('pointermove', handlePointerMove);
+      window.addEventListener('pointerup', handlePointerUp);
+      window.addEventListener('pointercancel', handlePointerUp);
     }
 
     return () => {
-      window.removeEventListener('mousemove', handleMouseMove);
-      window.removeEventListener('mouseup', handleMouseUp);
+      window.removeEventListener('pointermove', handlePointerMove);
+      window.removeEventListener('pointerup', handlePointerUp);
+      window.removeEventListener('pointercancel', handlePointerUp);
     };
   }, [
     draggingId,
@@ -211,7 +213,7 @@ export const Canvas2D = ({
     <div
       ref={containerRef}
       onClick={handleCanvasClick}
-      className="w-full h-full relative overflow-auto flex items-center justify-center p-8 select-none bg-[#f4f8ff]"
+    className="studio-canvas w-full h-full relative overflow-auto flex items-center justify-center p-8 select-none bg-[#f4f8ff]"
       style={{
         backgroundImage: 'radial-gradient(circle at center, #ffffff 0%, #eef4ff 100%)',
       }}

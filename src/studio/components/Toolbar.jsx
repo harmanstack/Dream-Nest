@@ -28,7 +28,7 @@ export const Toolbar = ({
   onToggleSnap,
 }) => {
   return (
-    <div className="h-12 bg-[#f8fbff] border-b border-[#dbeafe] px-5 flex items-center justify-between z-20 select-none shrink-0">
+    <div className="studio-toolbar h-12 bg-[#f8fbff] border-b border-[#dbeafe] px-5 flex items-center justify-between z-20 select-none shrink-0">
       {/* Left tools: Snap & History */}
       <div className="flex items-center gap-2.5">
         {/* Snap to Grid Toggle */}

@@ -49,7 +49,7 @@ export const PropertiesPanel = ({
 
   if (!selectedElement) {
     return (
-      <aside className="w-80 bg-white border-l border-[#dbeafe] flex flex-col h-full z-20 select-none p-6 shrink-0 shadow-xs">
+      <aside className="studio-properties w-80 bg-white border-l border-[#dbeafe] flex flex-col h-full z-20 select-none p-6 shrink-0 shadow-xs">
         <div className="flex items-center gap-2 pb-4 border-b border-[#dbeafe] text-[#172554]">
           <SlidersHorizontal className="w-4 h-4 text-[#2563eb]" />
           <h2 className="text-sm font-extrabold uppercase tracking-wider">PROPERTIES</h2>
@@ -120,7 +120,7 @@ export const PropertiesPanel = ({
   };
 
   return (
-    <aside className="w-80 bg-white border-l border-[#dbeafe] flex flex-col h-full z-20 select-none overflow-y-auto shrink-0 custom-scrollbar shadow-xs">
+    <aside className="studio-properties w-80 bg-white border-l border-[#dbeafe] flex flex-col h-full z-20 select-none overflow-y-auto shrink-0 custom-scrollbar shadow-xs">
       {/* Header with Title & Badge */}
       <div className="p-4 border-b border-[#dbeafe] bg-[#f8fbff] flex items-center justify-between">
         <div className="flex items-center gap-2">

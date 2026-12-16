@@ -409,6 +409,32 @@ export default function FloorPlanTemplates() {
           .dn-template-grid { grid-template-columns: 1fr; }
           .dn-template-top { align-items: flex-start; }
         }
+        @media (max-width: 768px) {
+          .dn-template-toolbar { align-items: stretch; }
+          .dn-template-search { width: 100%; max-width: none; }
+          .dn-template-categories { width: 100%; }
+          .dn-template-categories button { min-height: 44px; }
+          .dn-template-select,
+          .dn-template-use { min-height: 44px; }
+          .dn-template-create { align-items: stretch; }
+          .dn-template-create input { width: 100%; }
+        }
+        @media (max-width: 480px) {
+          .dn-templates-page { width: 100%; overflow-x: hidden; padding: 16px 12px 28px; }
+          .dn-template-top { gap: 8px; }
+          .dn-template-heading { margin: 24px 0 18px; }
+          .dn-template-heading h1 { font-size: clamp(28px, 9vw, 36px); }
+          .dn-template-toolbar { gap: 12px; }
+          .dn-template-search { min-height: 48px; }
+          .dn-template-categories { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+          .dn-template-categories button { flex: 0 0 auto; }
+          .dn-template-preview { height: 170px; padding: 12px; }
+          .dn-template-card-body { padding: 16px 14px; }
+          .dn-template-actions { display: grid; grid-template-columns: 1fr; }
+          .dn-template-actions button { width: 100%; }
+          .dn-template-create { display: grid; grid-template-columns: 1fr; }
+          .dn-template-create .dn-template-use { width: 100%; }
+        }
       `}</style>
 
       <div className="dn-template-top">

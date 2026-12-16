@@ -23,7 +23,7 @@ export const Header = ({
   const navigate = useNavigate();
 
   return (
-    <header className="h-16 bg-white border-b border-[#dbeafe] px-5 flex items-center justify-between z-30 select-none shrink-0 shadow-sm">
+    <header className="studio-header h-16 bg-white border-b border-[#dbeafe] px-5 flex items-center justify-between z-30 select-none shrink-0 shadow-sm">
       {/* Brand logo & title */}
       <div className="flex items-center gap-3">
         {/* Back to website button */}

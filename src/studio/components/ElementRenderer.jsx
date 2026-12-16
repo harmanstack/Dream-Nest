@@ -20,14 +20,14 @@ export const ElementRenderer = ({
     onSelect(element.id, e);
   };
 
-  const handleMouseDown = (e) => {
-    if (e.button !== 0) return;
+  const handlePointerDown = (e) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
     e.stopPropagation();
     onStartDrag(element.id, e);
   };
 
-  const handleResizeMouseDown = (e, handle) => {
-    if (e.button !== 0) return;
+  const handleResizePointerDown = (e, handle) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
     e.stopPropagation();
     onStartResize(element.id, e, handle);
   };
@@ -40,7 +40,7 @@ export const ElementRenderer = ({
     <div
       id={`element-${element.id}`}
       onClick={handleClick}
-      onMouseDown={handleMouseDown}
+      onPointerDown={handlePointerDown}
       className={`group absolute cursor-move select-none transition-shadow ${
         isSelected ? 'z-50' : ''
       }`}
@@ -138,7 +138,7 @@ export const ElementRenderer = ({
 
           {/* Bottom-Right Interactive Resize Handle */}
           <div
-            onMouseDown={(e) => handleResizeMouseDown(e, 'se')}
+            onPointerDown={(e) => handleResizePointerDown(e, 'se')}
             className="absolute -bottom-2 -right-2 w-4 h-4 bg-[#2563eb] border-2 border-white rounded-full cursor-se-resize shadow-md hover:scale-125 transition-transform z-50 flex items-center justify-center"
             title="Drag to resize Width & Height"
           >
@@ -147,13 +147,13 @@ export const ElementRenderer = ({
 
           {/* Secondary Corner Handles for Visual Feedback */}
           <div
-            onMouseDown={(e) => handleResizeMouseDown(e, 'e')}
+            onPointerDown={(e) => handleResizePointerDown(e, 'e')}
             className="absolute top-1/2 -right-2 -translate-y-1/2 w-3 h-3 bg-[#2563eb] border-2 border-white rounded-full cursor-e-resize shadow-md hover:scale-125 transition-transform z-50"
             title="Drag to resize Width"
           />
 
           <div
-            onMouseDown={(e) => handleResizeMouseDown(e, 's')}
+            onPointerDown={(e) => handleResizePointerDown(e, 's')}
             className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3 h-3 bg-[#2563eb] border-2 border-white rounded-full cursor-s-resize shadow-md hover:scale-125 transition-transform z-50"
             title="Drag to resize Height"
           />
